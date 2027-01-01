@@ -1,11 +1,13 @@
 # Smart Irrigation Prediction Using Machine Learning
 
 ## About the Project
+
 This project focuses on predicting irrigation requirements using machine learning classification algorithms.
 
 The objective is to use agricultural data to predict whether irrigation is required, helping support smarter and more efficient water management.
 
 ## Project Workflow
+
 1. Data Loading
 2. Data Cleaning
 3. Exploratory Data Analysis (EDA)
@@ -15,6 +17,7 @@ The objective is to use agricultural data to predict whether irrigation is requi
 7. Model Evaluation
 
 ## Machine Learning Algorithms
+
 - K-Nearest Neighbors (KNN)
 - Logistic Regression
 - Decision Tree Classifier
@@ -49,6 +52,7 @@ Soil moisture resistance was the most influential feature in the Random Forest m
 *Note: The reported results should be further validated to rule out data leakage and overfitting.*
 
 ## Technologies and Libraries
+
 - Python
 - Google Colab
 - Pandas
@@ -67,6 +71,7 @@ Smart-irrigation-ML/
 ```
 
 ## How to Run
+
 1. Clone or download this repository.
 2. Open `ml_proj.ipynb` using Google Colab or Jupyter Notebook.
 3. Install dependencies using `pip install -r requirements.txt`.
@@ -74,4 +79,5 @@ Smart-irrigation-ML/
 5. Run the notebook cells sequentially.
 
 ## Project Outcome
+
 This project demonstrates the application of supervised machine learning classification techniques to an agricultural irrigation problem, covering data exploration, preprocessing, model training and performance evaluation.
