@@ -51,6 +51,40 @@ Smart-Irrigation-ML/
 │
 ├── Smart_Irrigation.ipynb
 └── README.md
+## Model Performance
+
+The implemented classification models were evaluated using test data.
+
+| Model | Accuracy |
+|---|---:|
+| K-Nearest Neighbors (KNN) | 94.80% |
+| Logistic Regression | 100% |
+| Decision Tree | 100% |
+| Random Forest | 100% |
+
+### Confusion Matrix
+
+All three models achieved the following confusion matrix:
+
+| | Predicted Negative | Predicted Positive |
+|---|---:|---:|
+| Actual Negative | 470 | 0 |
+| Actual Positive | 0 | 702 |
+
+### Feature Importance
+
+Random Forest feature importance:
+
+| Feature | Importance |
+|---|---:|
+| Soil Moisture Resistance (Ohm) | 98.84% |
+| Ambient Temperature (°C) | 0.58% |
+| Atmospheric Humidity (%) | 0.58% |
+
+Soil moisture resistance was the most influential feature in the Random Forest model.
+
+*Note: The reported results are based on the current train-test evaluation and should be further validated to rule out data leakage and overfitting.*
+
 ```
 
 ## How to Run
