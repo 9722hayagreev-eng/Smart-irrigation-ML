@@ -63,12 +63,11 @@ Soil moisture resistance was the most influential feature in the Random Forest m
 
 ## Repository Structure
 
-```text
 Smart-irrigation-ML/
-├── ml_proj.ipynb
-├── README.md
-└── requirements.txt
-```
+
+- ml_proj.ipynb
+- README.md
+- requirements.txt
 
 ## How to Run
 
